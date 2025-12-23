@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: white;
+    color: black;
+}
+
+#worksheet {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.problem {
+    margin: 20px;
+    text-align: right;
+    font-family: monospace;
+    font-size: 18px;
+    width: 100px;
+}
+
+.problem p {
+    margin: 5px 0;
+}
+
+.line {
+    border: none;
+    border-top: 1px solid black;
+    margin: 5px 0;
+}
+
+.sum {
+    height: 20px; /* Space for student to write */
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    margin: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+@media print {
+    .buttons {
+        display: none;
+    }
+    #worksheet {
+        display: block; /* Ensure clean layout for print */
+    }
+    .problem {
+        page-break-inside: avoid; /* Avoid breaking problems across pages */
+    }
+}

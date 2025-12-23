@@ -1,0 +1,7 @@
+print("LAGU DINO")
+print("")
+print("Tangannya kecil, Gigi bertaring")
+print("Kukunya runcing, Tak makan sayur")
+print("Tak makan sayur, Makannya dagin")
+print("Kalau mengaung")
+print("yang lain langsung mundur")
